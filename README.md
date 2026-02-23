@@ -2,6 +2,18 @@
 
 removes annoying ai button from google search
 
+before:
+
+![image](images/before.png)
+
+after:
+
+![image](images/after.png)
+
+### use from Mozilla
+
+- https://addons.mozilla.org/en-US/firefox/addon/googlenoai/
+
 ### build
 
 ```bash
